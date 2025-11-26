@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Heart Particle Sculptor",
+  "description": "A real-time 3D interactive particle system controlled by hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
