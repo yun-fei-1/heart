@@ -3,6 +3,15 @@ import { useFrame, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
 import { ParticleConfig } from '../types';
 
+// Add type definitions for R3F elements to fix JSX errors
+declare global {
+  namespace JSX {
+    interface IntrinsicElements {
+      instancedMesh: any;
+    }
+  }
+}
+
 interface MeteorShowerProps {
   config: ParticleConfig;
 }

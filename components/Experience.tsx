@@ -5,6 +5,16 @@ import ParticleSystem from './ParticleSystem';
 import MeteorShower from './MeteorShower';
 import { ParticleConfig } from '../types';
 
+// Add type definitions for R3F elements to fix JSX errors
+declare global {
+  namespace JSX {
+    interface IntrinsicElements {
+      ambientLight: any;
+      color: any;
+    }
+  }
+}
+
 interface ExperienceProps {
   config: ParticleConfig;
   clenchFactor: number;

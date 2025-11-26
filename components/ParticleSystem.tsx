@@ -3,6 +3,18 @@ import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { ParticleConfig } from '../types';
 
+// Add type definitions for R3F elements to fix JSX errors
+declare global {
+  namespace JSX {
+    interface IntrinsicElements {
+      points: any;
+      bufferGeometry: any;
+      bufferAttribute: any;
+      shaderMaterial: any;
+    }
+  }
+}
+
 // Shader code
 const vertexShader = `
   uniform float uTime;
